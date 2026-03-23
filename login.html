@@ -1,23 +1,110 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        body {
+            background-image: url("https://img.freepik.com/premium-vector/internet-connection-network-connection-background-with-low-poly-dot-circle-line-light-digital-technology-backdrop_71208-248.jpg");
+            background-size: cover;
+            min-height: 90vh;
+        }
+
+        .parent-container {
+            background-color: white;
+            width: 30%;
+            margin:5% auto 0% auto;
+            text-align: center;
+            padding: 4px 10px 30px 10px;
+            font-family: sans-serif;
+        }
+        .parent-container a{
+            color: black;
+        }
+
+        .form-field {
+            margin: 5% 5px;
+        }
+
+        .form-field input {
+            padding: 10px;
+            width: 80%;
+            
+        }
+
+        .form-checkbox  .login-link {
+            margin: auto;
+            width: 85;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+        .btn-grad {
+            background-image: linear-gradient(to right, #77A1D3 0%, #79CBCA 51%, #77A1D3 100%);
+            margin: 10px auto;
+            padding: 10px 45px;
+            width: 75%;
+            text-align: center;
+            text-transform: uppercase;
+            transition: 0.5s;
+            background-size: 200% auto;
+            color: white;
+            box-shadow: 0 0 20px #eee;
+            border-radius: 10px;
+            display: block;
+            outline: none;
+            border: none;
+        }
+
+        .btn-grad:hover {
+            background-position: right center;
+            color: #fff;
+            text-decoration: none;
+        }
+        .login-link{
+            margin-top:8%;
+            text-align: center;
+        }
+        
+    </style>
+
 </head>
+
 <body>
-    <form action="./image.html">
-        <p>
-            <input type="email" placeholder="Enter email">
-        </p>
-        <p>
-            <input type="password"  placeholder="Enter password">
-        </p>
-        <a href="">forget password?</a>
-        <p>Dont have an account
-            <a href="./index.html">Register</a>
-        </p>
-        <button>Login</button>
+
+    <form class="parent-container">
+        <h3>CREATE ACCOUNT</h3>
+        <div class="form-field">
+            <input type="text" placeholder="Your Name">
+        </div>
+        <div class="form-field">
+            <input type="email" placeholder="Your Email">
+        </div>
+        <div class="form-field">
+            <input type="password" placeholder="password">
+        </div>
+        <div class="form-field">
+            <input type="password" placeholder="Repeat your password">
+        </div>
+        <div class="form-checkbox">
+            <input type="checkbox" id="agree" />
+            <label for="agree">agree all statemnts in
+                <a href="">Terms of Service</a>
+            </label>
+            <div>
+                <div class="form-field">
+                    <button class="btn-grad">SIGN UP</button>
+                <div class="form-field Login-link">
+                    Have already an account?
+                    <a href="">Login here</a>
+                </div>
+
+
+            </div>
+
+
     </form>
 </body>
+
 </html>
